@@ -83,7 +83,7 @@ return {
     {
       '<F4>',
       function()
-        require('dapui').toggle()
+        require('dapui').toggle { reset = true }
       end,
       desc = 'Debug: See last session result.',
     },
